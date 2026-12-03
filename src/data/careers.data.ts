@@ -180,44 +180,5 @@ export const OPEN_ROLES = [
             "Strong understanding of hardware–firmware interaction and system integration.",
             "Experience with fire safety, BMS or industrial IoT products."
         ]
-    },
-    {
-        id: 6,
-        role: "PCB Design Engineer",
-        location: "Bengaluru, India (on-site)",
-        role_type: "Full Time",
-        reportsTo: "Engineering Manager",
-        experienceRequired: "2-3",
-        eduacation: "B.E. / B.Tech (Electronics / Electrical / ECE or related)",
-        roleSummary: "You will design PCB layouts in Altium Designer and/or Cadence Allegro, from component placement and routing to Gerber release, working closely with hardware, mechanical and manufacturing teams to build reliable boards.",
-        responsibilities: [
-            "Design PCB layouts in Altium Designer or Cadence Allegro.",
-            "Place components and route boards to schematic and design requirements.",
-            "Apply design constraints: clearance, trace width, spacing and routing rules.",
-            "Work on multilayer PCBs and layer stack-up.",
-            "Create and maintain footprints and component libraries.",
-            "Run Design Rule Checks (DRC) and resolve layout issues.",
-            "Generate Gerber files, drill files and manufacturing documentation.",
-            "Review schematics and optimise layouts with hardware engineers.",
-            "Support fabrication, assembly and prototypes, following DFM and DFT guidelines."
-        ],
-        skills: [
-            "2-3 years of hands-on PCB layout design.",
-            "Altium Designer and/or Cadence Allegro.",
-            "The full PCB design flow, from schematic to Gerber release.",
-            "PCB design constraints and design-rule management.",
-            "Multilayer PCB design and layer stack-up.",
-            "Component placement, routing and footprint/library creation.",
-            "PCB fabrication and assembly processes.",
-            "Good communication, problem-solving and teamwork."
-        ],
-        mustHave: [],
-        goodToHave: [
-            "Mentor Graphics Xpedition.",
-            "High-speed PCB design: DDR, Ethernet, USB and differential-pair routing.",
-            "Impedance-controlled routing and length matching.",
-            "Basics of signal integrity (SI) and power integrity (PI).",
-            "EMI/EMC design practices."
-        ]
-    },
+    }
 ];
