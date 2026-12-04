@@ -225,7 +225,7 @@ export default function JobDetails() {
       formData.append("name", name);
       formData.append("email", email);
       formData.append("phone", phone ?? "");
-      formData.append("role", job.role);
+      formData.append("roleId", String(job.id));
       formData.append("resume", resumeFile);
 
       const response = await fetch("/api/careers", {
