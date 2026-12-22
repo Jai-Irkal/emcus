@@ -35,6 +35,7 @@ export const OPEN_ROLES = [
             "Taking over legacy codebases and driving a project takeover independently.",
             "Technical leadership: team building, hiring, mentoring, code reviews, estimation and Agile delivery"
         ],
+        mustHave: [],
         goodToHave: [
             "Technical leadership: team building, hiring, mentoring, code reviews, estimation and Agile delivery",
             "Strong documentation and stakeholder management skills."
