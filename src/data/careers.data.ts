@@ -1,8 +1,49 @@
 export const OPEN_ROLES = [
     {
+        id: 5,
+        role: "Technical Lead (C#/.NET)",
+        location: "Bangalore, India (on-site, 5 days)",
+        role_type: "Full Time",
+        reportsTo: "Engineering Manager",
+        experienceRequired: "10+",
+        eduacation: "B.E. / B.Tech / Diploma (CS / IT)",
+        roleSummary: "You will lead the takeover of existing C# / .NET applications from our engineering team in the Netherlands and build a dedicated development team in India. The role combines hands-on development of APIs, integrations and Azure services with technical leadership, from knowledge transfer through to independent delivery.",
+        responsibilities: [
+            "Work with the Netherlands engineering team to understand the product, architecture, business requirements and integration workflows.",
+            "Lead the onsite project takeover and structured knowledge transfer to the India team.",
+            "Own C# / .NET applications, APIs, web services and enterprise integrations end to end.",
+            "Develop and optimize RESTful APIs, SOAP web services and system interfaces, including data mapping, transformation and message processing.",
+            "Build cloud integrations using Azure services, messaging platforms, microservices and event-driven architecture.",
+            "Set up development environments, repositories, build systems, testing infrastructure and CI/CD pipelines in India.",
+            "Recruit, build and mentor the India team so it can deliver independently.",
+            "Lead technical design, architecture and code reviews, effort estimation and task planning.",
+            "Ensure quality, security and performance through unit, integration, SIT and UAT testing",
+            "Resolve integration failures, technical debt and project risks, and keep documentation and stakeholder updates current."
+        ],
+        skills: [
+            "10+ years in C#, .NET Framework, .NET Core and .NET 6 / 8 / 10.",
+            "OOP, SOLID principles, design patterns, dependency injection and software architecture.",
+            "LINQ, generics, delegates, events, async programming and multithreading.",
+            "ASP.NET Core, RESTful APIs, SOAP web services, API design and versioning.",
+            "JSON, XML, XSD, WSDL, serialisation, data mapping and validation.",
+            "SQL Server, T-SQL, Entity Framework Core, stored procedures and query optimisation.",
+            "OAuth 2.0, JWT and API security.",
+            "Azure Functions, Azure API Management, Azure Service Bus, RabbitMQ and Kafka.",
+            "Microservices, distributed systems and event-driven architecture.",
+            "Visual Studio, Swagger / OpenAPI, Postman, Git, NuGet, Azure DevOps and CI/CD.",
+            "Unit and integration testing with NUnit, xUnit or MSTest and mocking frameworks.",
+            "Taking over legacy codebases and driving a project takeover independently.",
+            "Technical leadership: team building, hiring, mentoring, code reviews, estimation and Agile delivery"
+        ],
+        goodToHave: [
+            "Technical leadership: team building, hiring, mentoring, code reviews, estimation and Agile delivery",
+            "Strong documentation and stakeholder management skills."
+        ]
+    },
+    {
         id: 1,
         role: "Embedded Linux Engineer",
-        location: "Bengaluru, India (on-site)",
+        location: "Bangalore, India (on-site)",
         role_type: "Full Time",
         reportsTo: "Engineering Manager",
         experienceRequired: "3+",
@@ -41,7 +82,7 @@ export const OPEN_ROLES = [
     {
         id: 2,
         role: "Mechanical Design Engineer",
-        location: "Bengaluru, India (on-site)",
+        location: "Bangalore, India (on-site)",
         role_type: "Full Time",
         reportsTo: "Engineering Manager",
         experienceRequired: "2-5",
@@ -80,7 +121,7 @@ export const OPEN_ROLES = [
     {
         id: 3,
         role: "Full Stack Software Developer",
-        location: "Bengaluru, India",
+        location: "Bangalore, India",
         role_type: "Full Time",
         reportsTo: "Engineering Manager",
         experienceRequired: "6-8",
@@ -112,7 +153,7 @@ export const OPEN_ROLES = [
     {
         id: 4,
         role: "Automation Test Engineer",
-        location: "Bengaluru, India",
+        location: "Bangalore, India",
         reportsTo: "Engineering Manager",
         experienceRequired: "10–12",
         eduacation: "B.E./B.Tech (CS/IT/ECE) or equivalent",
@@ -144,7 +185,7 @@ export const OPEN_ROLES = [
     {
         id: 5,
         role: "Hardware Design Engineer",
-        location: "Bengaluru, India (on-site)",
+        location: "Bangalore, India (on-site)",
         role_type: "Full Time",
         reportsTo: "Engineering Manager",
         experienceRequired: "5-8",
