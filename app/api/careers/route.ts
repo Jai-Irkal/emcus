@@ -54,7 +54,7 @@ export async function POST(req: Request) {
     const resend = new Resend(process.env.RESEND_API_KEY);
     const { data, error } = await resend.emails.send({
       from: "EMCUS Careers <career@emcus.co.in>",
-      to: ["info@emcus.co.in", "Suman.B@emcus.co.in"],
+      to: ["info@emcus.co.in", "Suman.B@emcus.co.in", "Sivaranjini.D@emcus.co.in"],
       replyTo: email,
       subject: `New Job Application - ${job.role}`,
       react: CareerTemplate({ name, email, role: job.role }),
